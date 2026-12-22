@@ -1,25 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My p5 Phone Sketch</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      overflow: hidden;
-      background: #141414;
-    }
-  </style>
-
-  <!-- p5.js 2.x -->
-  <script src="https://cdn.jsdelivr.net/npm/p5@2.3.2/lib/p5.js"></script>
-
-  <!-- p5-phone: the permission tap and gesture lock -->
-  <script src="https://cdn.jsdelivr.net/npm/p5-phone@1.15.3/dist/p5-phone.min.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sundial</title>
+<!-- Link-preview image: replace images/key-image.jpg with your key image (about 1200 px wide). -->
+<meta property="og:title" content="Sundial">
+<meta property="og:description" content="WRITE: your one-sentence description">
+<meta property="og:image" content="images/key-image.jpg">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <script src="sketch.js"></script>
+
+<!--
+  HOW TO USE THIS FILE
+  1. Each dashed box is an image slot. To fill one, delete the <div class="slot"> line
+     and put the <img> shown in the comment next to it in its place.
+  2. Each grey italic line starting with "WRITE:" is a spot for your own words. Replace it.
+  3. Put your photos in a folder called images/ next to this file. Resize them to about 1600 px wide.
+  4. File names are case sensitive on GitHub Pages. Match them exactly and don't start paths with a slash.
+-->
+
+<nav class="top">
+  <a href="#overview">Overview</a>
+  <a href="#development">Development</a>
+  <a href="#technical">Technical</a>
+</nav>
+
+<!-- ============================== OVERVIEW ============================== -->
+<main>
+<section id="overview">
+
+  <figure class="key">
+    <div class="slot tall" role="img" aria-label="Key image slot">KEY IMAGE<br><small>People using the work, in a setting that suits it. Not generated.</small></div>
+    <!-- <img src="images/key-image.jpg" alt="WRITE: who is doing what, e.g. two people stand at a window beside a propped-up phone"> -->
+  </figure>
+
+  <h1>Sundial</h1>
+  <p class="lede todo">WRITE: one sentence that says what it is.</p>
+
+  <div class="video">
+    <div class="slot wide" role="img" aria-label="Video slot">VIDEO, 10 to 20 seconds<br><small>Start on the action. Public or Unlisted on YouTube or Vimeo.</small></div>
+    <!-- Replace the slot with the embed code from YouTube or Vimeo, for example:
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Sundial in use" allowfullscreen loading="lazy"></iframe>
+    -->
+  </div>
+
+  <div class="text">
+    <p class="todo">WRITE: what it is.</p>
+    <p class="todo">WRITE: what people do with it.</p>
+    <p class="todo">WRITE: how it brings more than one person in.</p>
+  </div>
+
+  <div class="try">
+    <a class="button" href="#" id="try-link">Try it yourself</a>
+    <!-- Set href to the address of your working project. Test it from this page, then on a phone. -->
+    <ul class="needs todo">
+      <li>WRITE: what you need (a phone)</li>
+      <li>WRITE: how many people</li>
+      <li>WRITE: where to stand or point</li>
+    </ul>
+  </div>
+
+  <div class="grid">
+    <figure>
+      <div class="slot" role="img" aria-label="Secondary image slot 1">IMAGE 1</div>
+      <!-- <img src="images/secondary-1.jpg" alt="WRITE: who is doing what"> -->
+    </figure>
+    <figure>
+      <div class="slot" role="img" aria-label="Secondary image slot 2">IMAGE 2</div>
+      <!-- <img src="images/secondary-2.jpg" alt="WRITE: who is doing what"> -->
+    </figure>
+    <figure>
+      <div class="slot" role="img" aria-label="Secondary image slot 3">IMAGE 3</div>
+      <!-- <img src="images/secondary-3.jpg" alt="WRITE: who is doing what"> -->
+    </figure>
+    <figure>
+      <div class="slot" role="img" aria-label="Secondary image slot 4">IMAGE 4 (optional)</div>
+      <!-- <img src="images/secondary-4.jpg" alt="WRITE: who is doing what"> -->
+    </figure>
+  </div>
+  <p class="hint">Each secondary image should show something the key image does not.</p>
+
+</section>
+
+<!-- ============================ DEVELOPMENT ============================= -->
+<section id="development">
+  <h2>Development</h2>
+  <p class="todo">WRITE (optional): one line on how the project got here.</p>
+
+  <!-- One block per version. Copy a block to add more, delete one to remove it.
+       Pick the moments where the project changed, not every detail. -->
+  <article class="version">
+    <figure>
+      <div class="slot" role="img" aria-label="Version 1 image slot">VERSION 1 IMAGE<br><small>The first version</small></div>
+      <!-- <img src="images/v1.jpg" alt="WRITE: what the first version looked like and who is using it"> -->
+    </figure>
+    <div class="body">
+      <h3>First version</h3>
+      <p class="todo">WRITE: what it was, in one or two sentences.</p>
+      <p class="todo">WRITE: what testing showed you, and what you changed because of it.</p>
+    </div>
+  </article>
+
+  <article class="version">
+    <figure>
+      <div class="slot" role="img" aria-label="Version 2 image slot">VERSION 2 IMAGE</div>
+      <!-- <img src="images/v2.jpg" alt="WRITE: ..."> -->
+    </figure>
+    <div class="body">
+      <h3>WRITE: version name</h3>
+      <p class="todo">WRITE: what it was.</p>
+      <p class="todo">WRITE: what testing showed you, and what you changed.</p>
+    </div>
+  </article>
+
+  <article class="version">
+    <figure>
+      <div class="slot" role="img" aria-label="Version 3 image slot">VERSION 3 IMAGE</div>
+      <!-- <img src="images/v3.jpg" alt="WRITE: ..."> -->
+    </figure>
+    <div class="body">
+      <h3>WRITE: version name</h3>
+      <p class="todo">WRITE: what it was.</p>
+      <p class="todo">WRITE: what testing showed you, and what you changed.</p>
+    </div>
+  </article>
+
+  <article class="version">
+    <figure>
+      <div class="slot" role="img" aria-label="Latest version image slot">LATEST VERSION IMAGE</div>
+      <!-- <img src="images/latest.jpg" alt="WRITE: ..."> -->
+    </figure>
+    <div class="body">
+      <h3>Latest version</h3>
+      <p class="todo">WRITE: what it is now.</p>
+    </div>
+  </article>
+</section>
+
+<!-- ============================== TECHNICAL ============================== -->
+<section id="technical">
+  <h2>Technical</h2>
+
+  <figure class="diagram">
+    <div class="slot wide" role="img" aria-label="System diagram slot">SYSTEM DIAGRAM<br><small>Readable on a phone. Boxes for the parts, labelled arrows for what moves between them.</small></div>
+    <!-- <img src="images/system-diagram.png" alt="WRITE: what the diagram shows, e.g. the phone camera sends brightness to the web page, which draws the print on the screen"> -->
+  </figure>
+
+  <div class="text">
+    <p class="todo">WRITE: how it works, in plain words.</p>
+  </div>
+
+  <p class="links"><a href="#" id="code-link">See the code</a>
+    <!-- Set href to your GitHub repo or your p5.js web editor sketch. -->
+  </p>
+
+  <p class="todo">WRITE (optional): the tools and methods you used to write the code.</p>
+</section>
+</main>
+
+<footer>
+  <p class="todo">WRITE: a short credit line, such as the course and the year.</p>
+</footer>
+
 </body>
 </html>
